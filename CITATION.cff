@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: "GBM-SIMUL: continuum simulation of glioblastoma progression in microfluidic devices"
+message: "If you use this software, please cite both the software and the paper below."
+type: software
+authors:
+  - family-names: "Ayensa-Jiménez"
+    given-names: "Jacobo"
+    orcid: "https://orcid.org/0000-0003-2564-6038"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-07"
+repository-code: "https://github.com/Ayensa-Jimenez/GBM-SIMUL"
+keywords:
+  - glioblastoma
+  - organ-on-chip
+  - reaction-diffusion
+  - mathematical oncology
+preferred-citation:
+  type: article
+  title: "Mathematical formulation and parametric analysis of in vitro cell models in microfluidic devices. Application to different stages of glioblastoma evolution"
+  authors:
+    - family-names: "Ayensa-Jiménez"
+      given-names: "Jacobo"
+    - family-names: "Pérez-Aliacar"
+      given-names: "Marina"
+    - family-names: "Randelovic"
+      given-names: "Teodora"
+    - family-names: "Oliván"
+      given-names: "Sara"
+    - family-names: "Fernández"
+      given-names: "Luis"
+    - family-names: "Sanz-Herrera"
+      given-names: "José Antonio"
+    - family-names: "Ochoa"
+      given-names: "Ignacio"
+    - family-names: "Doweidar"
+      given-names: "Mohamed H."
+    - family-names: "Doblaré"
+      given-names: "Manuel"
+  journal: "Scientific Reports"
+  volume: 10
+  start: 21193
+  year: 2020
+  doi: "10.1038/s41598-020-78215-3"
