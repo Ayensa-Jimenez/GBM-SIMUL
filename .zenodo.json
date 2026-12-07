@@ -1,0 +1,21 @@
+{
+  "title": "GBM-SIMUL: continuum simulation of glioblastoma progression in microfluidic devices",
+  "description": "Simulation code for the coupled cell-oxygen continuum model of glioblastoma progression in microfluidic devices, accompanying Ayensa-Jimenez et al., Scientific Reports 10:21193 (2020).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ayensa-Jimenez, Jacobo",
+      "orcid": "0000-0003-2564-6038",
+      "affiliation": "Universidad Politecnica de Madrid"
+    }
+  ],
+  "keywords": ["glioblastoma", "organ-on-chip", "reaction-diffusion", "mathematical oncology", "scientific computing"],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41598-020-78215-3",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
